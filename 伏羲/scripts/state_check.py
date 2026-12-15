@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-state_check.py — 状态库机械校验脚本（v1.3.0 · 只报告，不阻断）
+state_check.py — 状态库机械校验脚本（v1.3.1 · 只报告，不阻断）
+v1.3.1：新增 S01 本书文风自证检查（文风锚点空泛模板话，INFO，只报告不阻断；不跨书比对）
 v1.3.0：REQUIRED_FILES 补 hooks.md / regression-tests.md / project/state-schema.md
 （14→17）；F01 文案改「20 项中必查 17 项」，不再让报错数字大于实际检查数。
 v1.2.0（v1.6.2 配套）：闭集收编「待埋」（hooks 增 已作废）；新增 T06 埋设计划超期
@@ -19,6 +20,7 @@ v1.2.0（v1.6.2 配套）：闭集收编「待埋」（hooks 增 已作废）；
   F 组 格式：文件存在性 / 表头缺列 / 编号重复与跳号 / 状态闭合枚举 / 必填空格
   T 组 时间：伏笔超期未回收 / 钩子超期未兑现 / 活跃标记与规则不符 / 出场调度超期 / 时间线章号断档
   X 组 交叉：RT-xxx 与 Hxx 引用是否存在 / 快照枚举越界 / 快照角色未登记 / 已回收但无实际回收章
+  S 组 自证：文风锚点是否命中空泛模板话（本书只与自己比，不跨书）
 级别约定:
   ERROR  数据结构不可用或违反闭合枚举（必然要修）
   WARN   与规范判定规则冲突（应修，但可能是作者有意为之）
@@ -506,6 +508,26 @@ def check_snapshot_cast(dirpath):
             "可能是别名/化名/代称，需人工确认")
 
 
+
+# —— S 组：本书自证（v1.3.1 · 反趋同，只报告不阻断）——
+GENERIC_TAGS = ("简洁有力", "幽默风趣", "跌宕起伏", "扣人心弦", "文笔细腻", "节奏紧凑",
+                "语言生动", "文学性与商业性", "平淡中见真情")
+
+
+def check_book_voice(dirpath):
+    """S01：文风锚点三标签是否命中空泛模板话（启发式，INFO）。
+    本书只与自己比——不读任何其他项目/工作区，不找"上一本"。"""
+    anchor = locate(dirpath, "style_anchor.md")
+    if anchor is None:
+        return
+    text = read(os.path.join(dirpath, anchor)) or ""
+    hit = [t for t in GENERIC_TAGS if t in text]
+    if hit:
+        add("S01", "INFO", "style_anchor.md",
+            "文风锚点命中空泛模板话，本书文风未立：" + "、".join(hit),
+            "换成具体到本书可指认的标签；命中 banned_words.md 空泛标签黑名单＝0b-3 打回")
+
+
 def main():
     ap = argparse.ArgumentParser(add_help=True)
     ap.add_argument("--dir", required=True)
@@ -588,6 +610,7 @@ def main():
     check_refs(root, cur)
     check_snapshot(root, schema_path)
     check_snapshot_cast(root)
+    check_book_voice(root)
 
     order = {"ERROR": 0, "WARN": 1, "INFO": 2}
     findings.sort(key=lambda f: (order[f["level"]], f["code"], f["where"]))
