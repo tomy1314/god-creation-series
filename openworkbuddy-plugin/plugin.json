@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "god-creation-series",
+  "version": "1.0.0",
+  "description": "造神序列：十二个技能接力的长篇小说创作套件（走跑飞）。",
+  "license": "MIT"
+}
