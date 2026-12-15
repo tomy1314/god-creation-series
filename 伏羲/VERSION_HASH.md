@@ -6,7 +6,7 @@
 
 | 文件 | SHA-256 |
 |---|---|
-| `CHANGELOG.md` | `335eac26025612671c58a996ef6ff724b1f41089d48183659f787fd3c1ee1023` |
+| `CHANGELOG.md` | `78f699c0deb401e959d459d5a67c921f7781fd5fc81b4366aff38465a612e7e0` |
 | `LICENSE` | `fe4bb17328ad5cbd0fe95f21de4e22c44aeaa0d4bd5f2a91a1e2bfce9efb822e` |
 | `SKILL.md` | `c301572d8451b34269a1a34e389fdbcaaa9a8cab8eb76693a9fbaba94e034afd` |
 | `banned_words.md` | `7679f9be4a34a1be611e3d2dacb6581bdcd4ca2a5b7b403345189b7f0ec4fff3` |
@@ -44,7 +44,7 @@
 | `references/genres/yulequan.md` | `220a70a1d8ae9f2ac61736406d50cfae066ccec86a55546ed1decb2375ddf651` |
 | `references/genres/zhongtian.md` | `982090a3a3d5e7d6424b63be2396e819545f93a8f52013675cdb5768f87e16fa` |
 | `references/human-touch-examples.md` | `2a9bfb079a52055bf92a067df2555ca449dfd5808ed921fc0f32d0e1639050cd` |
-| `references/init-and-genre.md` | `f812fcccd18047a9648fdf936f926f2baba78290df60ef2b70c3a4fdede13423` |
+| `references/init-and-genre.md` | `203d9f93b6873ccd41d0a49495ccd339d54243e89a6756e0c2625eec0fdabe44` |
 | `references/modes.md` | `54b5228ce4593ed0b809408a909529716a409576cc94bac532d0331502d49688` |
 | `references/poetry.md` | `6039313a85ce10b4016bc46ec6171cdbe8b9bf50a121adf5e40018d0e0e720c2` |
 | `references/process-gates.md` | `f09b39846710473bcbe9c16edaa5ee8efeed4e1093c529462db70fd456ef3d9c` |
@@ -52,11 +52,11 @@
 | `references/prose-rules.md` | `67fe2f783b96fdbc2d26c7630874530fe4212161179094f85869c852e05fd635` |
 | `references/quality-audit.md` | `c2659a86dbb4876ba9cc297e306129f58be48e1d91f35f27672141a37daa7832` |
 | `references/refine.md` | `9c0006905ea0deac1d6faea1103fea7f9a5aaa69ff809a5665144c398062a4cc` |
-| `references/router.md` | `8d96822f7435968343207d7cb1247659788e836d500defc2af3402c1ebcab9a4` |
+| `references/router.md` | `19458c1ad8a11efb8a8e3398eb8c94d4f302d20e8f41df78584a64bc5f86eff4` |
 | `references/series-parallel.md` | `d43836bf87d1ef4387c16dac807c33c1031d74f9cee9f69046912010845cc5f2` |
-| `references/state-templates.md` | `64815e393023b53d54771c9a0ea886fdb7b8990e449e1d6d8b8412bb8b250a38` |
+| `references/state-templates.md` | `3c70a09c25416d525f1b7f05ca4602c26741ae40a634f37e44cfd85f9b9c642b` |
 | `references/tropes.md` | `da09ead9e8faeb47d97bed3d66b62b00d438fa7337985469a7274866365c95fc` |
-| `references/workflow.md` | `c8c8ef394f1c767bfa17eeea0286fbdcdad23baeba3a68c8060e20283ce8ad9c` |
+| `references/workflow.md` | `5e2a228cbc9bc75a186edec902623cac3e607d9ca98c8967c10369d234aa9ebe` |
 | `references/world-consistency.md` | `404faf807170cbf9353961cd6761473dcfc0bbd6d662da9acd78fa6c9c8c8b27` |
 | `references/writing-rules-general.md` | `a8c37038884b94ca5ad7dd6fa14c317dc3da80f53e4c6172b6bf65b18927cb85` |
 | `scripts/guard.py` | `689b3e31cac3c1570468ab790feebf80776094c6ba517c14781a411016690495` |

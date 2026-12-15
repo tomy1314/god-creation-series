@@ -26,5 +26,5 @@
 ### 验收与遗留
 
 - 作者拍板：2026-11-16（第二批改造指令第三条；第七条「打赢了也不算」频率）。
-- 回滚点：`D:\造神序列\_rollback\2026-11-15_patch4_pre\chiyou\`（SKILL.md v2.0 139 行；templates/antagonist-card.md 原版）。
+- 回滚点：`仓库根目录/_rollback/2026-11-15_patch4_pre/chiyou/`（SKILL.md v2.0 139 行；templates/antagonist-card.md 原版）。
 - **未做**：C 盘同步待作者单独放行（三步：备份→覆盖→`diff -r`）。

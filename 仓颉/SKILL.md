@@ -165,7 +165,7 @@ modified_by: 走跑飞
 
 ## 8. 落盘
 
-输出到 `D:\造神序列\<书名>\project\terminology.md`。六项质检全过才准写文件；带 ✗ 项落盘＝未完成。
+输出到 `项目目录/<书名>/project/terminology.md`。六项质检全过才准写文件；带 ✗ 项落盘＝未完成。
 
 ---
 
