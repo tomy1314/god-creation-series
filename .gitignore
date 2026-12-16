@@ -1,6 +1,25 @@
 # 未发表创作内容：不得进入任何一次提交（公开后不可撤回）
-# 带行号前缀的临时导出副本
-/_export_for_review/
+# 白名单：只放行下面这些，其余一律忽略（新开的书默认不进仓库）
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/盘古/
+!/女娲/
+!/仓颉/
+!/天机/
+!/蚩尤/
+!/共工/
+!/祝融/
+!/月老/
+!/烛龙/
+!/白泽/
+!/伏羲/
+!/openworkbuddy-plugin/
+!/_external_mechanisms/
+!/_rollback/
+!/tools/
 # 本机与编辑器杂项
 Thumbs.db
 .DS_Store
